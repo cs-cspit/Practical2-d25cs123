@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+    
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            align-items: center;
+            text-align: center;
+            padding-bottom: 50px;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            
+            }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #1638cf;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        a {
+            display: block;
+            color: #1638cf;
+            text-decoration: none;
+        }
+        .form-links{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+        .form-links a {
+            flex: auto;
+            margin-top: 0;
+           
+        }
+        </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Results.html">Results</a></li>
+            <li><a href="Academics.html">Academics</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="Attendance.html">Attendance</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <br>
+    <div class="container">
+        <h2>Login</h2>
+        <p>Please enter your credentials to login.</p>
+    <form action="index.html" method="post">
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        
+        <button type="submit">Login</button>
+
+        <div class="form-links"><a href="forgot-password.html" style = "position: absolute;">Forgot Password?</a>
+        <a href="admin.html" style ="padding-left: 75%;">Admin Login</a>
+        </div>
+    
+    </form>
+    </div>
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-col footer-logo">
+      <img src="https://www.charusat.ac.in/_next/static/media/CHARUSAT_NEW.6cad095d.png" alt="CHARUSAT Logo" style="height:40px; margin-bottom:10px;">
+      <div style="font-weight:bold; font-size:1.2em;">CHARUSAT</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">Contact</div>
+      <div><span>📍</span> Charotar University of Science and Technology,<br>CHARUSAT Campus,<br>Off. Nadiad–Petlad Highway, Changa-388421</div><br>
+      <div><span>📞</span> +91 2697 265011/21</div><br>
+      <div><span>✉️</span> info@charusat.ac.in</div><br>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">Quick Links</div>
+      <div><a href="index.html">Home</a></div><br>
+      <div><a href="Academics.html">Academics</a></div><br>
+      <div><a href="Results.html">Results</a></div><br>
+      <div><a href="profile.html">Profile</a></div><br>
+      <div><a href="Attendance.html">Attendance</a></div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">Hours</div>
+      <div><span>⏰</span> Mon – Sat: 09:00 AM – 4:30 PM</div>
+      <div style="font-size:0.9em;">(Except Public Holidays and 2<sup>nd</sup> & 4<sup>th</sup> Saturdays)</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 CHARUSAT. All rights reserved.
+  </div>
+</footer>
+
+    
+</body>
+</html>
